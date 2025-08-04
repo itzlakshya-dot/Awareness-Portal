@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awareness Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-shield-heart"></i>
+                <h1>
+                    <span class="en">Cyber & Consumer Awareness</span>
+                    <span class="hi">साइबर और उपभोक्ता जागरूकता</span>
+                </h1>
+            </div>
+            <nav class="main-nav">
+                <button id="lang-toggle" class="btn">
+                    <span class="en">हिन्दी</span><span class="hi">English</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-container" class="container view-overview">
+
+        <div id="overview-section" class="page-section">
+            
+            <div id="home-slider-container" class="slider-container">
+                <div class="slider">
+                    <div class="slide"><img src="images/poster-alert.png" alt="A red alert symbol representing cyber threats"></div>
+                    <div class="slide"><img src="images/poster-rights.png" alt="A price tag with a checkmark and the text Rights Included"></div>
+                    <div class="slide"><img src="images/poster-defense.png" alt="A shield protecting a green plant from a storm"></div>
+                </div>
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <div class="overview-grid">
+                <div class="overview-panel cyber-theme">
+                    <div class="overview-background" style="background-image: url('images/cyber-portal.png');"></div>
+                    <div class="overview-content">
+                        <h2><i class="fas fa-shield-alt"></i> <span class="en">Cyber Awareness</span><span class="hi">साइबर जागरूकता</span></h2>
+                        <p><span class="en">Your guide to digital safety and security.</span><span class="hi">डिजिटल सुरक्षा के लिए आपकी मार्गदर्शिका।</span></p>
+                        <button class="btn btn-explore" data-view="cyber">
+                            <span class="en">Explore</span><span class="hi">अन्वेषण करें</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="overview-panel consumer-theme">
+                     <div class="overview-background" style="background-image: url('images/consumer-portal.png');"></div>
+                    <div class="overview-content">
+                        <h2><i class="fas fa-gavel"></i> <span class="en">Consumer Awareness</span><span class="hi">उपभोक्ता जागरूकता</span></h2>
+                        <p><span class="en">Know your rights as a consumer.</span><span class="hi">एक उपभोक्ता के रूप में अपने अधिकार जानें।</span></p>
+                        <button class="btn btn-explore" data-view="consumer">
+                            <span class="en">Explore</span><span class="hi">अन्वेषण करें</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="initiative-section">
+                <h2><span class="en">About This Initiative</span><span class="hi">इस पहल के बारे में</span></h2>
+                <p><span class="en">This portal is a personal initiative dedicated to empowering our community. By spreading clear, accessible awareness, we can collectively reduce cybercrimes and ensure every citizen knows how to use their consumer rights effectively. Our goal is to build a safer, more informed society for everyone.</span><span class="hi">यह पोर्टल हमारे समुदाय को सशक्त बनाने के लिए समर्पित एक व्यक्तिगत पहल है। स्पष्ट, सुलभ जागरूकता फैलाकर, हम सामूहिक रूप से साइबर अपराधों को कम कर सकते हैं और यह सुनिश्चित कर सकते हैं कि प्रत्येक नागरिक अपने उपभोक्ता अधिकारों का प्रभावी ढंग से उपयोग करना जानता है। हमारा लक्ष्य सभी के लिए एक सुरक्षित, अधिक जागरूक समाज का निर्माण करना है।</span></p>
+            </div>
+            
+            <div class="extra-section">
+                 <h2><i class="fas fa-download"></i> <span class="en">Downloadable Resources</span><span class="hi">डाउनलोड करने योग्य संसाधन</span></h2>
+                 <p><span class="en">Download PDFs for offline reading and sharing. (Note: These are placeholder links.)</span><span class="hi">ऑफ़लाइन पढ़ने और साझा करने के लिए पीडीएफ डाउनलोड करें। (नोट: ये प्लेसहोल्डर लिंक हैं।)</span></p>
+                 <div class="download-links">
+                     <a href="#" class="btn download-btn cyber-theme"><span class="en">Cyber Safety Tips PDF</span><span class="hi">साइबर सुरक्षा टिप्स पीडीएफ</span></a>
+                     <a href="#" class="btn download-btn consumer-theme"><span class="en">Consumer Rights PDF</span><span class="hi">उपभोक्ता अधिकार पीडीएफ</span></a>
+                 </div>
+            </div>
+
+            <div class="extra-section">
+                <h2><i class="fas fa-comments"></i> <span class="en">Feedback & Suggestions</span><span class="hi">प्रतिक्रिया और सुझाव</span></h2>
+                
+                <form id="feedbackForm" class="feedback-form">
+                    <div class="form-row">
+                        <input type="text" name="entry.350510195" placeholder="Name / नाम" required>
+                        <input type="email" name="entry.339879782" placeholder="Email / ईमेल" required>
+                    </div>
+                    <textarea name="entry.618574304" rows="4" placeholder="Your Message / आपका संदेश" required></textarea>
+                    <button type="submit" class="btn"><span class="en">Submit Feedback</span><span class="hi">प्रतिक्रिया भेजें</span></button>
+                </form>
+                
+                <p id="form-message" class="form-message"></p>
+            </div>
+        </div>
+
+        <div id="cyber-section" class="page-section detail-view">
+            <button class="btn btn-back"><i class="fas fa-arrow-left"></i> <span class="en">Back</span><span class="hi">वापस</span></button>
+            <div class="detail-header-image" style="background-image: url('images/cyber-portal.png');"></div>
+            <h2 class="section-title cyber-theme"><i class="fas fa-shield-alt"></i> <span class="en">Cyber Awareness Guide</span><span class="hi">साइबर जागरूकता गाइड</span></h2>
+            
+            <div class="detail-content-wrapper">
+                <nav class="quick-nav">
+                    <ul>
+                        <li><a href="#what-is-cyber"><span class="en">What is Cybercrime?</span><span class="hi">साइबर अपराध क्या है?</span></a></li>
+                        <li><a href="#cyber-types"><span class="en">Types of Crime</span><span class="hi">अपराध के प्रकार</span></a></li>
+                        <li><a href="#social-media-safety"><span class="en">Social Media Safety</span><span class="hi">सोशल मीडिया सुरक्षा</span></a></li>
+                        <li><a href="#online-banking-tips"><span class="en">Online Banking Tips</span><span class="hi">ऑनलाइन बैंकिंग टिप्स</span></a></li>
+                        <li><a href="#how-to-avoid"><span class="en">Preventive Measures</span><span class="hi">निवारक उपाय</span></a></li>
+                        <li><a href="#how-to-report-cyber"><span class="en">How to Report</span><span class="hi">कैसे रिपोर्ट करें</span></a></li>
+                    </ul>
+                </nav>
+                <div class="detail-content card-grid">
+                    <div class="card full-width-card cyber-theme" id="what-is-cyber">
+                        <h3><span class="en">1. What is Cybercrime?</span><span class="hi">१. साइबर अपराध क्या है?</span></h3>
+                        <p><span class="en">Cybercrime is any criminal activity that involves a computer, networked device, or a network. The crime can take place 'on' the computer (identity theft, financial theft) or the network can be the 'target' (denial-of-service attacks). Criminals often use social engineering—manipulating people into giving up confidential information—by creating a sense of urgency, fear, or trust.</span><span class="hi">साइबर अपराध कोई भी आपराधिक गतिविधि है जिसमें कंप्यूटर, नेटवर्क डिवाइस या नेटवर्क शामिल होता है। अपराध कंप्यूटर 'पर' हो सकता है (पहचान की चोरी, वित्तीय चोरी) या नेटवर्क 'लक्ष्य' हो सकता है (सेवा-से-इनकार हमले)। अपराधी अक्सर सोशल इंजीनियरिंग का उपयोग करते हैं—तात्कालिकता, भय, या विश्वास की भावना पैदा करके लोगों को गोपनीय जानकारी देने के लिए हेरफेर करते हैं।</span></p>
+                    </div>
+                    <div class="card cyber-theme" id="cyber-types">
+                        <h3><span class="en">2. Types of Cybercrime</span><span class="hi">२. साइबर अपराध के प्रकार</span></h3>
+                        <div class="accordion">
+                            <div class="accordion-item"><button class="accordion-header" aria-expanded="false"><span class="en">Phishing</span><span class="hi">फ़िशिंग</span></button><div class="accordion-content"><p><span class="en">Scammers send fraudulent emails appearing to be from a legitimate source (like a bank or a popular service) to trick you into revealing sensitive information like passwords, credit card numbers, or OTPs.</span><span class="hi">धोखेबाज़ वैध स्रोत (जैसे बैंक या एक लोकप्रिय सेवा) से प्रतीत होने वाले धोखाधड़ी वाले ईमेल भेजकर आपको पासवर्ड, क्रेडिट कार्ड नंबर या ओटीपी जैसी संवेदनशील जानकारी प्रकट करने के लिए धोखा देते हैं।</span></p></div></div>
+                            <div class="accordion-item"><button class="accordion-header" aria-expanded="false"><span class="en">Malware Attacks</span><span class="hi">मैलवेयर हमले</span></button><div class="accordion-content"><p><span class="en">Malicious software (viruses, ransomware, spyware) is designed to damage devices, steal data, or gain unauthorized access to computer systems when a user clicks a bad link or opens a malicious attachment.</span><span class="hi">दुर्भावनापूर्ण सॉफ़्टवेयर (वायरस, रैंसमवेयर, स्पाइवेयर) उपकरणों को नुकसान पहुँचाने, डेटा चोरी करने या कंप्यूटर सिस्टम तक अनधिकृत पहुँच प्राप्त करने के लिए डिज़ाइन किया गया है जब कोई उपयोगकर्ता किसी खराब लिंक पर क्लिक करता है या एक दुर्भावनापूर्ण अटैचमेंट खोलता है।</span></p></div></div>
+                             <div class="accordion-item"><button class="accordion-header" aria-expanded="false"><span class="en">Online Scams (Job, Lottery)</span><span class="hi">ऑनलाइन घोटाले (नौकरी, लॉटरी)</span></button><div class="accordion-content"><p><span class="en">Fraudsters create fake job offers, lottery winnings, or impersonate officials to trick individuals into paying fees or giving away personal information.</span><span class="hi">धोखेबाज नकली नौकरी के प्रस्ताव, लॉटरी जीतने या अधिकारियों का प्रतिरूपण करके लोगों से शुल्क वसूलने या व्यक्तिगत जानकारी देने के लिए धोखा देते हैं।</span></p></div></div>
+                        </div>
+                    </div>
+                    <div class="card cyber-theme" id="social-media-safety">
+                        <h3><span class="en">3. Social Media Safety</span><span class="hi">३. सोशल मीडिया सुरक्षा</span></h3>
+                        <ul>
+                            <li><span class="en"><strong>Privacy Settings:</strong> Regularly review and strengthen the privacy settings on all your social media accounts. Limit who can see your posts and personal information.</span><span class="hi"><strong>गोपनीयता सेटिंग्स:</strong> अपने सभी सोशल मीडिया खातों पर नियमित रूप से गोपनीयता सेटिंग्स की समीक्षा करें और उन्हें मजबूत करें। सीमित करें कि कौन आपकी पोस्ट और व्यक्तिगत जानकारी देख सकता है।</span></li>
+                            <li><span class="en"><strong>Think Before You Share:</strong> Avoid posting sensitive personal information like your full address, phone number, or financial details.</span><span class="hi"><strong>साझा करने से पहले सोचें:</strong> अपना पूरा पता, फोन नंबर या वित्तीय विवरण जैसी संवेदनशील व्यक्तिगत जानकारी पोस्ट करने से बचें।</span></li>
+                        </ul>
+                    </div>
+                    <div class="card cyber-theme" id="online-banking-tips">
+                        <h3><span class="en">4. Online Banking Tips</span><span class="hi">४. ऑनलाइन बैंकिंग टिप्स</span></h3>
+                        <ul>
+                            <li><span class="en"><strong>Official Apps Only:</strong> Always use the official mobile banking app from your bank or access their official website directly by typing the address yourself.</span><span class="hi"><strong>केवल आधिकारिक ऐप्स:</strong> हमेशा अपने बैंक के आधिकारिक मोबाइल बैंकिंग ऐप का उपयोग करें या स्वयं पता टाइप करके सीधे उनकी आधिकारिक वेबसाइट पर जाएं।</span></li>
+                            <li><span class="en"><strong>Check for 'https':</strong> Ensure the website URL begins with "https://" and shows a padlock icon, indicating a secure connection.</span><span class="hi"><strong>'https' के लिए जाँच करें:</strong> सुनिश्चित करें कि वेबसाइट का URL "https://" से शुरू होता है और एक पैडलॉक आइकन दिखाता है, जो एक सुरक्षित कनेक्शन का संकेत देता है।</span></li>
+                        </ul>
+                    </div>
+                     <div class="card cyber-theme" id="how-to-avoid">
+                        <h3><span class="en">5. Preventive Measures</span><span class="hi">५. निवारक उपाय</span></h3>
+                        <ul>
+                            <li><span class="en">Use strong, unique passwords for every account. A password manager can help.</span><span class="hi">प्रत्येक खाते के लिए मजबूत, अद्वितीय पासवर्ड का उपयोग करें। एक पासवर्ड प्रबंधक मदद कर सकता है।</span></li>
+                            <li><span class="en">Enable Two-Factor Authentication (2FA) wherever possible.</span><span class="hi">जहां भी संभव हो, टू-फैक्टर ऑथेंटिकेशन (2FA) सक्षम करें।</span></li>
+                            <li><span class="en">Keep your software and operating system updated to patch security holes.</span><span class="hi">सुरक्षा खामियों को दूर करने के लिए अपने सॉफ्टवेयर और ऑपरेटिंग सिस्टम को अपडेट रखें।</span></li>
+                             <li><span class="en">Be careful on public Wi-Fi. Use a VPN for security if you need to access sensitive accounts.</span><span class="hi">सार्वजनिक वाई-फाई पर सावधान रहें। यदि आपको संवेदनशील खातों तक पहुंचने की आवश्यकता है तो सुरक्षा के लिए वीपीएन का उपयोग करें।</span></li>
+                        </ul>
+                    </div>
+                    <div class="card full-width-card cyber-theme" id="how-to-report-cyber">
+                         <h3><span class="en">6. How, Where, and When to Report</span><span class="hi">६. कैसे, कहाँ और कब रिपोर्ट करें</span></h3>
+                         <div class="report-box cyber-theme"><p><span class="en">If you are a victim of a cybercrime, report it immediately. Call the National Cybercrime Helpline:</span><span class="hi">यदि आप साइबर अपराध के शिकार हैं, तो तुरंत इसकी रिपोर्ट करें। राष्ट्रीय साइबर अपराध हेल्पलाइन पर कॉल करें:</span></p><div class="helpline-number">1930</div><p><span class="en">Or file a complaint online at:</span><span class="hi">या ऑनलाइन शिकायत दर्ज करें:</span></p><a href="https://cybercrime.gov.in" target="_blank" class="report-link">cybercrime.gov.in</a></div>
+                    </div>
+                    <div class="card full-width-card cyber-theme" id="cyber-complaint-steps">
+                        <h3><span class="en">Step-by-Step Guide to Filing a Complaint</span><span class="hi">शिकायत दर्ज करने के लिए चरण-दर-चरण मार्गदर्शिका</span></h3>
+                        <ol class="step-guide">
+                            <li><span class="en">Gather all evidence, such as screenshots, transaction details, and communications.</span><span class="hi">सभी सबूत इकट्ठा करें, जैसे स्क्रीनशॉट, लेनदेन का विवरण और संचार।</span></li>
+                            <li><span class="en">Visit the National Cyber Crime Reporting Portal at cybercrime.gov.in.</span><span class="hi">राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल cybercrime.gov.in पर जाएं।</span></li>
+                            <li><span class="en">Click on "File a Complaint" and accept the terms and conditions.</span><span class="hi">"शिकायत दर्ज करें" पर क्लिक करें और नियम और शर्तें स्वीकार करें।</span></li>
+                            <li><span class="en">Provide your personal details and all the information about the incident accurately.</span><span class="hi">अपना व्यक्तिगत विवरण और घटना के बारे में सभी जानकारी सटीक रूप से प्रदान करें।</span></li>
+                            <li><span class="en">Submit the complaint and save the acknowledgement number for future reference.</span><span class="hi">शिकायत जमा करें और भविष्य के संदर्भ के लिए पावती संख्या सहेजें।</span></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="consumer-section" class="page-section detail-view">
+            <button class="btn btn-back"><i class="fas fa-arrow-left"></i> <span class="en">Back</span><span class="hi">वापस</span></button>
+            <div class="detail-header-image" style="background-image: url('images/consumer-portal.png');"></div>
+            <h2 class="section-title consumer-theme"><i class="fas fa-gavel"></i> <span class="en">Consumer Rights Guide</span><span class="hi">उपभोक्ता अधिकार गाइड</span></h2>
+            <div class="detail-content-wrapper">
+                <nav class="quick-nav">
+                    <ul>
+                        <li><a href="#what-are-rights"><span class="en">Your Rights</span><span class="hi">आपके अधिकार</span></a></li>
+                        <li><a href="#scam-alerts"><span class="en">Scam Alerts</span><span class="hi">घोटाले की चेतावनी</span></a></li>
+                        <li><a href="#case-studies"><span class="en">Case Studies</span><span class="hi">केस स्टडी</span></a></li>
+                        <li><a href="#how-to-report-consumer"><span class="en">How to Report</span><span class="hi">कैसे रिपोर्ट करें</span></a></li>
+                    </ul>
+                </nav>
+                <div class="detail-content card-grid">
+                    <div class="card full-width-card consumer-theme" id="what-are-rights">
+                        <h3><span class="en">1. What are the Consumer Rights of a Citizen?</span><span class="hi">१. एक नागरिक के उपभोक्ता अधिकार क्या हैं?</span></h3>
+                        <ul>
+                            <li><span class="en"><strong>Right to Safety:</strong> To be protected against the marketing of goods and services which are hazardous to life and property.</span><span class="hi"><strong>सुरक्षा का अधिकार:</strong> जीवन और संपत्ति के लिए खतरनाक वस्तुओं और सेवाओं के विपणन से सुरक्षा।</span></li>
+                            <li><span class="en"><strong>Right to be Informed:</strong> To be informed about the quality, quantity, potency, purity, standard, and price of goods or services.</span><span class="hi"><strong>सूचित किए जाने का अधिकार:</strong> वस्तुओं या सेवाओं की गुणवत्ता, मात्रा, शक्ति, शुद्धता, मानक और कीमत के बारे में सूचित किया जाना।</span></li>
+                            <li><span class="en"><strong>Right to Choose:</strong> To be assured, wherever possible, access to a variety of goods and services at competitive prices.</span><span class="hi"><strong>चुनने का अधिकार:</strong> जहां भी संभव हो, प्रतिस्पर्धी कीमतों पर विभिन्न प्रकार की वस्तुओं और सेवाओं तक पहुंच का आश्वासन।</span></li>
+                             <li><span class="en"><strong>Right to be Heard:</strong> To be heard and to be assured that consumer's interests will receive due consideration at appropriate forums.</span><span class="hi"><strong>सुने जाने का अधिकार:</strong> अपनी बात रखने और यह आश्वासन पाने का कि उपभोक्ता के हितों पर उचित मंचों पर उचित ध्यान दिया जाएगा।</span></li>
+                            <li><span class="en"><strong>Right to Seek Redressal:</strong> To seek redressal against unfair trade practices or restrictive trade practices or unscrupulous exploitation of consumers.</span><span class="hi"><strong>निवारण का अधिकार:</strong> अनुचित व्यापार प्रथाओं या प्रतिबंधात्मक व्यापार प्रथाओं या उपभोक्ताओं के बेईमान शोषण के खिलाफ निवारण की मांग करना।</span></li>
+                        </ul>
+                    </div>
+                    <div class="card consumer-theme" id="scam-alerts">
+                        <h3><span class="en">2. Common Consumer Scam Alerts</span><span class="hi">२. आम उपभोक्ता घोटाले की चेतावनी</span></h3>
+                        <p><span class="en">Beware of fake shopping websites with unrealistic discounts, fraudulent prize notifications, and fake customer care numbers found online. Always verify before you buy or pay.</span><span class="hi">अवास्तविक छूट, धोखाधड़ी वाले पुरस्कार सूचनाओं और ऑनलाइन पाए जाने वाले नकली कस्टमर केयर नंबरों वाली नकली शॉपिंग वेबसाइटों से सावधान रहें। खरीदने या भुगतान करने से पहले हमेशा सत्यापित करें।</span></p>
+                    </div>
+                    <div class="card consumer-theme" id="case-studies">
+                        <h3><span class="en">3. Real-life Case Study (Example)</span><span class="hi">३. वास्तविक जीवन केस स्टडी (उदाहरण)</span></h3>
+                        <p><span class="en">A person ordered a phone online but received a bar of soap. They immediately contacted the seller with photo evidence. When the seller refused to help, they filed a complaint on the National Consumer Helpline portal with all the details. The forum intervened, and the seller was directed to issue a full refund and compensation.</span><span class="hi">एक व्यक्ति ने ऑनलाइन एक फोन ऑर्डर किया लेकिन उसे साबुन की एक पट्टी मिली। उन्होंने तुरंत फोटो सबूत के साथ विक्रेता से संपर्क किया। जब विक्रेता ने मदद करने से इनकार कर दिया, तो उन्होंने राष्ट्रीय उपभोक्ता हेल्पलाइन पोर्टल पर सभी विवरणों के साथ शिकायत दर्ज की। फोरम ने हस्तक्षेप किया, और विक्रेता को पूरा रिफंड और मुआवजा जारी करने का निर्देश दिया गया।</span></p>
+                    </div>
+                    <div class="card full-width-card consumer-theme" id="how-to-report-consumer">
+                        <h3><span class="en">4. Procedure to raise a complaint</span><span class="hi">४. शिकायत दर्ज करने की प्रक्रिया</span></h3>
+                        <div class="report-box consumer-theme"><p><span class="en">Call National Consumer Helpline:</span><span class="hi">राष्ट्रीय उपभोक्ता हेल्पलाइन पर कॉल करें:</span></p><div class="helpline-number">1915</div><p><span class="en">Or file an online complaint using the E-Daakhil portal:</span><span class="hi">या ई-दाखिल पोर्टल का उपयोग करके ऑनलाइन शिकायत दर्ज करें:</span></p><a href="https://edaakhil.nic.in" target="_blank" class="report-link">edaakhil.nic.in</a></div>
+                    </div>
+                    <div class="card full-width-card consumer-theme" id="consumer-complaint-steps">
+                        <h3><span class="en">Step-by-Step Guide to Filing a Complaint</span><span class="hi">शिकायत दर्ज करने के लिए चरण-दर-चरण मार्गदर्शिका</span></h3>
+                        <ol class="step-guide">
+                            <li><span class="en">Collect necessary documents: Bill/receipt, warranty/guarantee card, and any correspondence with the seller.</span><span class="hi">आवश्यक दस्तावेज एकत्र करें: बिल/रसीद, वारंटी/गारंटी कार्ड, और विक्रेता के साथ कोई भी पत्राचार।</span></li>
+                            <li><span class="en">Visit the E-Daakhil portal at edaakhil.nic.in.</span><span class="hi">ई-दाखिल पोर्टल edaakhil.nic.in पर जाएं।</span></li>
+                            <li><span class="en">Register as a new user and create your account.</span><span class="hi">एक नए उपयोगकर्ता के रूप में पंजीकरण करें और अपना खाता बनाएं।</span></li>
+                            <li><span class="en">Fill out the complaint form with details of the product/service and the issue faced.</span><span class="hi">उत्पाद/सेवा और आई समस्या के विवरण के साथ शिकायत फ़ॉर्म भरें।</span></li>
+                            <li><span class="en">Upload the supporting documents and pay the requisite fee online, if applicable.</span><span class="hi">समर्थन दस्तावेज अपलोड करें और यदि लागू हो तो अपेक्षित शुल्क का ऑनलाइन भुगतान करें।</span></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p><span class="en">A Social Internship Project by Lakshya</span><span class="hi">लक्ष्य द्वारा एक सामाजिक इंटर्नशिप परियोजना</span></p>
+        <p><span class="en">&copy; 2025 Cyber & Consumer Awareness Portal</span><span class="hi">&copy; २०२५ साइबर और उपभोक्ता जागरूकता पोर्टल</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
